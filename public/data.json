@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 95,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 2000,
+    "image": "https://i.ibb.co.com/fVFx9X4j/Virat-Kohli-India-celebrates-50th-century-Cricket-November-15-2023.webp"
+  },
+  {
+    "id": 2,
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 93,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1800,
+    "image": "https://i.ibb.co.com/8gqSJBnh/1749462943083-babar-azam.webp"
+  },
+  {
+    "id": 3,
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 90,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm spin",
+    "price": 1500,
+    "image": "https://i.ibb.co.com/8nRGpYsP/image-115605-1678807950.webp"
+  },
+  {
+    "id": 4,
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicket-keeper",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "price": 1600,
+    "image": "https://i.ibb.co.com/cqWsYth/179geido-jos-buttler-625x300-02-March-26.webp"
+  },
+  {
+    "id": 5,
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm leg spin",
+    "price": 1700,
+    "image": "https://i.ibb.co.com/1GYLZFWg/8mvq5v38-rashid-khan-625x300-26-June-24.webp"
+  },
+  {
+    "id": 6,
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 89,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm leg spin",
+    "price": 1750,
+    "image": "https://i.ibb.co.com/RTD78QkS/warner-player-of-the-tournamen-0-1200x768-1-1.webp"
+  },
+  {
+    "id": 7,
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 94,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 1900,
+    "image": "https://i.ibb.co.com/sp6sLsBV/AFP-20241122-36-N39-GM-v1-High-Res-Cricket-Aus-Ind-1733131187.webp"
+  },
+  {
+    "id": 8,
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 91,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 1850,
+    "image": "https://i.ibb.co.com/213NgmLj/84522a0c15e2730e8137ef6162579936.webp"
+  },
+  {
+    "id": 9,
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off-break",
+    "price": 1950,
+    "image": "https://i.ibb.co.com/PG5gZ8RL/2hgbprag-rohit-sharma-625x300-07-December-25.webp"
+  },
+  {
+    "id": 10,
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 85,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 1200,
+    "image": "https://i.ibb.co.com/ynjFMX7K/383539.webp"
+  }
+]
